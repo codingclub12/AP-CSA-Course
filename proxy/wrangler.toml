@@ -1,0 +1,17 @@
+name = "apcs-judge0-proxy"
+main = "src/index.js"
+compatibility_date = "2024-09-01"
+
+# Public-facing config. Secrets (JUDGE0_AUTH_TOKEN) live in Cloudflare,
+# set via `wrangler secret put JUDGE0_AUTH_TOKEN`.
+[vars]
+JUDGE0_URL = "https://your-judge0.up.railway.app"
+RATE_LIMIT_PER_HOUR = "20"
+ALLOWED_ORIGINS = "https://your-lessons-domain.com,http://localhost:8080"
+
+# KV namespace for per-IP rate limiting.
+# Create with: wrangler kv:namespace create RATE_LIMIT
+# Then paste the returned id below.
+[[kv_namespaces]]
+binding = "RATE_LIMIT"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"

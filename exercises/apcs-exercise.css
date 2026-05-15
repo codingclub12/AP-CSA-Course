@@ -1,0 +1,70 @@
+.apcs-exercise__wrap {
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  overflow: hidden;
+  margin: 1em 0;
+  background: #fff;
+}
+
+.apcs-exercise__header {
+  padding: 6px 12px;
+  background: #f6f8fa;
+  border-bottom: 1px solid #d0d7de;
+  font-size: 0.85em;
+  font-weight: 600;
+  color: #57606a;
+}
+
+.apcs-exercise__editor {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  padding: 10px 12px;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  resize: vertical;
+  box-sizing: border-box;
+  background: #fff;
+  color: #1f2328;
+}
+
+.apcs-exercise__controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-top: 1px solid #d0d7de;
+  background: #f6f8fa;
+}
+
+.apcs-exercise__run {
+  background: #1f883d;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.apcs-exercise__run:hover { background: #1a7f37; }
+.apcs-exercise__run:disabled { background: #94d3a2; cursor: not-allowed; }
+
+.apcs-exercise__status {
+  font-size: 0.85em;
+  color: #57606a;
+}
+
+.apcs-exercise__output {
+  margin: 0;
+  padding: 10px 12px;
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 13px;
+  white-space: pre-wrap;
+  min-height: 1.5em;
+}
+.apcs-exercise__output[data-kind="error"] { color: #ffa198; }
+.apcs-exercise__output[data-kind="pending"] { color: #8b949e; }

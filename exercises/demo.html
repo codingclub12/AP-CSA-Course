@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>apcs-exercise demo</title>
+  <link rel="stylesheet" href="./apcs-exercise.css" />
+  <style>
+    body { max-width: 760px; margin: 2em auto; font-family: ui-sans-serif, system-ui, sans-serif; padding: 0 1em; }
+    h1 { font-size: 1.4em; }
+    h2 { font-size: 1.05em; margin-top: 1.5em; }
+  </style>
+</head>
+<body>
+  <h1>apcs-exercise demo</h1>
+  <p>Edit and Run each example. Output appears below the editor.</p>
+
+  <h2>Java 17</h2>
+  <div class="apcs-exercise"
+       data-language="java"
+       data-starter="public class Main {
+    public static void main(String[] args) {
+        System.out.println(&quot;Hello from Java&quot;);
+    }
+}"></div>
+
+  <h2>Python 3</h2>
+  <div class="apcs-exercise"
+       data-language="python"
+       data-starter="print('Hello from Python')
+for i in range(3):
+    print(i)"></div>
+
+  <h2>JavaScript</h2>
+  <div class="apcs-exercise"
+       data-language="javascript"
+       data-starter="console.log('Hello from JS');
+[1,2,3].forEach(n => console.log(n * n));"></div>
+
+  <script src="./apcs-exercise.js"></script>
+  <script>
+    // Swap in your real Worker URL after deploying the proxy.
+    ApcsExercise.configure({
+      proxyUrl: "https://apcs-judge0-proxy.YOUR-SUBDOMAIN.workers.dev/run",
+    });
+    ApcsExercise.mountAll();
+  </script>
+</body>
+</html>
